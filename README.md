@@ -129,7 +129,7 @@ AutoValue provides an interactive interface with the following features:
 ![AutoValue Dashboard](screenshots/dashboard.png)
 
 
-![Price Estimation](screenshots/price-estimation.png)
+![Price Estimation](screenshots/estimated-price.png)
 
 ---
 
