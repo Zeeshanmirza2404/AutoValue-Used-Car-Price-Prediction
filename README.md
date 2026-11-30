@@ -126,10 +126,10 @@ AutoValue provides an interactive interface with the following features:
 
 ## 📸 Application Preview
 
-![AutoValue Dashboard](screenshots/dashboard.png)
+![AutoValue Dashboard](Screenshots/dashboard.png)
 
 
-![Price Estimation](screenshots/estimated-price.png)
+![Price Estimation](Screenshots/estimated-price.png)
 
 ---
 
