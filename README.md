@@ -126,10 +126,12 @@ AutoValue provides an interactive interface with the following features:
 
 ## 📸 Application Preview
 
-![AutoValue Dashboard](screenshots/dashboard.png)
+![AutoValue Dashboard](Screenshots/dashboard.png)
 
 
-![Price Estimation](screenshots/price-estimation.png)
+![Price Estimation](Screenshots/estimated-price.png)
+
+**Link:** https://autovalue-used-car-price-prediction.streamlit.app/
 
 ---
 
@@ -152,7 +154,7 @@ cd AutoValue
 ### 3. Install dependencies
 
 ```bash
-pip install -r requirements.text
+pip install -r requirements.txt
 ```
 
 ### 4. Run the Streamlit application
@@ -174,9 +176,9 @@ AutoValue/
 ├── Used_car_prediction_model.ipynb
 ├── cardekho_dataset.csv
 ├── used_car_price_pipeline.pkl
-├── screenshots/
+├── Screenshots/
 │   ├── dashboard.png
-│   └── price-estimation.png
+│   └── estimated-price.png
 │
 ├── requirements.txt
 └── README.md

@@ -71,6 +71,9 @@ def load_vehicle_dataset():
     missing = required.difference(data.columns)
     if missing:
         raise ValueError(f"Dataset is missing required columns: {sorted(missing)}")
+    data = data.drop(columns=["Unnamed: 0"], errors="ignore").drop_duplicates().copy()
+    data["brand"] = data["brand"].replace({"ISUZU": "Isuzu"})
+    data = data[pd.to_numeric(data["seats"], errors="coerce") > 0]
     return data
 
 
